@@ -1,0 +1,1 @@
+export const OPEN_WEATHER_API_KEY = "0a9ccbdf322180edf467bff561d3ac3e";
